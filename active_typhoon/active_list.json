@@ -1,0 +1,50 @@
+{
+    "IO932026": {
+        "name": "INVEST",
+        "valid_time": "2026-12-06 06:00:00",
+        "coordinates": {
+            "lat": 5.4,
+            "lon": 84.0
+        },
+        "intensity": {
+            "mslp_hpa": 1007.0,
+            "max_wind_knots": 20.0
+        }
+    },
+    "SH052027": {
+        "name": "BERTRAND",
+        "valid_time": "2026-12-06 06:00:00",
+        "coordinates": {
+            "lat": -5.0,
+            "lon": 84.2
+        },
+        "intensity": {
+            "mslp_hpa": 968.0,
+            "max_wind_knots": 90.0
+        }
+    },
+    "SH062027": {
+        "name": "XAVIER",
+        "valid_time": "2026-12-06 06:00:00",
+        "coordinates": {
+            "lat": -11.3,
+            "lon": 165.4
+        },
+        "intensity": {
+            "mslp_hpa": 1006.0,
+            "max_wind_knots": 25.0
+        }
+    },
+    "WP922026": {
+        "name": "INVEST",
+        "valid_time": "2026-12-06 06:00:00",
+        "coordinates": {
+            "lat": 14.0,
+            "lon": 111.2
+        },
+        "intensity": {
+            "mslp_hpa": 1008.0,
+            "max_wind_knots": 20.0
+        }
+    }
+}
