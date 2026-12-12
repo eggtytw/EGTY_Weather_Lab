@@ -1,0 +1,50 @@
+{
+    "IO062026": {
+        "name": "KAANI",
+        "valid_time": "2026-12-12 06:00:00",
+        "coordinates": {
+            "lat": 3.2,
+            "lon": 69.8
+        },
+        "intensity": {
+            "mslp_hpa": 1008.0,
+            "max_wind_knots": 20.0
+        }
+    },
+    "SH052027": {
+        "name": "BERTRAND",
+        "valid_time": "2026-12-12 06:00:00",
+        "coordinates": {
+            "lat": -12.1,
+            "lon": 72.3
+        },
+        "intensity": {
+            "mslp_hpa": 943.0,
+            "max_wind_knots": 120.0
+        }
+    },
+    "SH072027": {
+        "name": "SEVEN",
+        "valid_time": "2026-12-12 06:00:00",
+        "coordinates": {
+            "lat": -7.8,
+            "lon": -170.3
+        },
+        "intensity": {
+            "mslp_hpa": 995.0,
+            "max_wind_knots": 45.0
+        }
+    },
+    "SH922027": {
+        "name": "INVEST",
+        "valid_time": "2026-12-11 18:00:00",
+        "coordinates": {
+            "lat": -7.7,
+            "lon": -171.1
+        },
+        "intensity": {
+            "mslp_hpa": 1002.0,
+            "max_wind_knots": 35.0
+        }
+    }
+}
