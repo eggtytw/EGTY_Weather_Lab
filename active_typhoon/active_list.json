@@ -1,0 +1,62 @@
+{
+    "IO952026": {
+        "name": "INVEST",
+        "valid_time": "2026-12-19 06:00:00",
+        "coordinates": {
+            "lat": 3.2,
+            "lon": 82.6
+        },
+        "intensity": {
+            "mslp_hpa": 1011.0,
+            "max_wind_knots": 25.0
+        }
+    },
+    "SH052027": {
+        "name": "BERTRAND",
+        "valid_time": "2026-12-18 18:00:00",
+        "coordinates": {
+            "lat": -18.9,
+            "lon": 67.0
+        },
+        "intensity": {
+            "mslp_hpa": 1008.0,
+            "max_wind_knots": 25.0
+        }
+    },
+    "SH072027": {
+        "name": "YANI",
+        "valid_time": "2026-12-19 06:00:00",
+        "coordinates": {
+            "lat": -9.9,
+            "lon": -162.3
+        },
+        "intensity": {
+            "mslp_hpa": 1006.0,
+            "max_wind_knots": 20.0
+        }
+    },
+    "SH932027": {
+        "name": "INVEST",
+        "valid_time": "2026-12-18 12:00:00",
+        "coordinates": {
+            "lat": -7.8,
+            "lon": 169.6
+        },
+        "intensity": {
+            "mslp_hpa": 1008.0,
+            "max_wind_knots": 15.0
+        }
+    },
+    "SH942027": {
+        "name": "INVEST",
+        "valid_time": "2026-12-19 06:00:00",
+        "coordinates": {
+            "lat": -9.2,
+            "lon": -151.0
+        },
+        "intensity": {
+            "mslp_hpa": 1006.0,
+            "max_wind_knots": 15.0
+        }
+    }
+}
