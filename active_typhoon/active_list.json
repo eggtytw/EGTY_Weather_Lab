@@ -1,0 +1,38 @@
+{
+    "SH082027": {
+        "name": "ZITA",
+        "valid_time": "2026-12-26 06:00:00",
+        "coordinates": {
+            "lat": -16.3,
+            "lon": -151.1
+        },
+        "intensity": {
+            "mslp_hpa": 1005.0,
+            "max_wind_knots": 15.0
+        }
+    },
+    "SH952027": {
+        "name": "INVEST",
+        "valid_time": "2026-12-24 00:00:00",
+        "coordinates": {
+            "lat": -13.9,
+            "lon": 144.0
+        },
+        "intensity": {
+            "mslp_hpa": 1006.0,
+            "max_wind_knots": 15.0
+        }
+    },
+    "SH962027": {
+        "name": "INVEST",
+        "valid_time": "2026-12-26 06:00:00",
+        "coordinates": {
+            "lat": -11.4,
+            "lon": 144.5
+        },
+        "intensity": {
+            "mslp_hpa": 1002.0,
+            "max_wind_knots": 25.0
+        }
+    }
+}
