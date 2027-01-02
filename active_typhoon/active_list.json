@@ -1,0 +1,38 @@
+{
+    "SH972027": {
+        "name": "INVEST",
+        "valid_time": "2027-01-02 06:00:00",
+        "coordinates": {
+            "lat": -12.4,
+            "lon": 138.0
+        },
+        "intensity": {
+            "mslp_hpa": 1006.0,
+            "max_wind_knots": 20.0
+        }
+    },
+    "SH982027": {
+        "name": "INVEST",
+        "valid_time": "2027-01-02 06:00:00",
+        "coordinates": {
+            "lat": -14.4,
+            "lon": 99.1
+        },
+        "intensity": {
+            "mslp_hpa": 1010.0,
+            "max_wind_knots": 15.0
+        }
+    },
+    "SH992027": {
+        "name": "INVEST",
+        "valid_time": "2027-01-02 06:00:00",
+        "coordinates": {
+            "lat": -11.5,
+            "lon": 152.7
+        },
+        "intensity": {
+            "mslp_hpa": 1004.0,
+            "max_wind_knots": 25.0
+        }
+    }
+}

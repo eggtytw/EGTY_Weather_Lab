@@ -1,0 +1,3594 @@
+{
+    "SH972027": [
+        {
+            "sample_id": -1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.21528054118583,
+                        "lon": 138.14285714285714
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.4948032924107,
+                        "max_wind_knots": 17.713072913437056,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.53760445682451,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0903472900391,
+                        "max_wind_knots": 18.213532546923183,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.349582172701947,
+                        "lon": 137.75
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.7878265380859,
+                        "max_wind_knots": 21.278801471109674,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.349582172701947,
+                        "lon": 137.8125
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.837043762207,
+                        "max_wind_knots": 23.930978196834467,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.349582172701947,
+                        "lon": 138.25
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.7728271484375,
+                        "max_wind_knots": 23.10896917714185,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.75
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.3043899536133,
+                        "max_wind_knots": 24.900444501537944,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314754,
+                        "lon": 139.0625
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.7739715576172,
+                        "max_wind_knots": 27.68909769393698,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 23.75,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.603064066852362,
+                        "lon": 139.5625
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.5266647338867,
+                        "max_wind_knots": 27.90264422025993,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.979108635097484,
+                        "lon": 140.125
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.9198226928711,
+                        "max_wind_knots": 26.898323227248895,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -15.22980501392757,
+                        "lon": 140.625
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.8751068115234,
+                        "max_wind_knots": 26.548640923006158,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.73119777158774,
+                        "lon": 141.1875
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.5700302124023,
+                        "max_wind_knots": 24.163317378621112,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -16.169916434540387,
+                        "lon": 141.75
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.1526870727539,
+                        "max_wind_knots": 21.90086568428763,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -16.483286908077993,
+                        "lon": 142.25
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.4006423950195,
+                        "max_wind_knots": 21.02793242878939,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -16.008754476721045,
+                        "lon": 142.14285714285714
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.031267438616,
+                        "max_wind_knots": 20.685121279828845,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -15.961002785515314,
+                        "lon": 142.41666666666666
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.5439249674479,
+                        "max_wind_knots": 21.609819070802583,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 0.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.36328125,
+                        "max_wind_knots": 18.25990273197707,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.8435668945312,
+                        "max_wind_knots": 20.59730925374265,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.1297607421875,
+                        "max_wind_knots": 25.732243611522048,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 999.9004516601562,
+                        "max_wind_knots": 28.42867216846695,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.3923950195312,
+                        "max_wind_knots": 26.099047453758864,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 997.4721069335938,
+                        "max_wind_knots": 29.184370284107185,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 999.4489135742188,
+                        "max_wind_knots": 34.49401328296304,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 190,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 996.2135009765625,
+                        "max_wind_knots": 32.32964842171807,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.0390625,
+                        "max_wind_knots": 30.250438223135557,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -17.29805013927576,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 997.599365234375,
+                        "max_wind_knots": 29.26535673149194,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.1372680664062,
+                        "max_wind_knots": 25.9210737726032,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 999.185302734375,
+                        "max_wind_knots": 22.324304033139814,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.2489013671875,
+                        "max_wind_knots": 22.178775956750066,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.9791259765625,
+                        "max_wind_knots": 19.280167490247784,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.149169921875,
+                        "max_wind_knots": 18.049287768734615,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 06:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.540771484375,
+                        "max_wind_knots": 18.664231785874993,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 12:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.3992919921875,
+                        "max_wind_knots": 15.899975647435168,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 18:00:00",
+                    "coordinates": {
+                        "lat": -17.29805013927576,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.9104614257812,
+                        "max_wind_knots": 17.62558137540063,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 00:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.575927734375,
+                        "max_wind_knots": 18.978590252933905,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 06:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.1006469726562,
+                        "max_wind_knots": 18.533249507504372,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 12:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.61669921875,
+                        "max_wind_knots": 15.449646837010961,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 18:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.05126953125,
+                        "max_wind_knots": 15.599682161441342,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.606201171875,
+                        "max_wind_knots": 15.304010308090074,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 06:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.5516967773438,
+                        "max_wind_knots": 15.505521937834633,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.5311889648438,
+                        "max_wind_knots": 17.380275834820583,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.627685546875,
+                        "max_wind_knots": 18.52060161526786,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.2327270507812,
+                        "max_wind_knots": 21.92819303636278,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0103149414062,
+                        "max_wind_knots": 25.322239691254897,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.4092407226562,
+                        "max_wind_knots": 24.20200888086349,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.6325073242188,
+                        "max_wind_knots": 25.343874412685583,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.273681640625,
+                        "max_wind_knots": 26.67371436826391,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.4169311523438,
+                        "max_wind_knots": 27.242206639358947,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.7600708007812,
+                        "max_wind_knots": 28.34925021837228,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.0215454101562,
+                        "max_wind_knots": 27.342582709725598,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.45947265625,
+                        "max_wind_knots": 24.642910180451253,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.8986206054688,
+                        "max_wind_knots": 21.147028979407946,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.44384765625,
+                        "max_wind_knots": 22.68411749690331,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.8814697265625,
+                        "max_wind_knots": 24.18234126510037,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.4122924804688,
+                        "max_wind_knots": 23.70690972602029,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 06:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.6007690429688,
+                        "max_wind_knots": 24.46611982379595,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 2.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.9935302734375,
+                        "max_wind_knots": 17.746178489146267,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.1339111328125,
+                        "max_wind_knots": 19.098636995531148,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.5393676757812,
+                        "max_wind_knots": 22.24095917216963,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.319580078125,
+                        "max_wind_knots": 26.283846497875995,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.7576293945312,
+                        "max_wind_knots": 25.021219161261484,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.5233764648438,
+                        "max_wind_knots": 24.576929388167212,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.52001953125,
+                        "max_wind_knots": 25.361734284683294,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.8445434570312,
+                        "max_wind_knots": 28.646035955948612,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.4852905273438,
+                        "max_wind_knots": 26.24049864546001,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.796875,
+                        "max_wind_knots": 25.099135273925704,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.8741455078125,
+                        "max_wind_knots": 21.249812408620844,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 143.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.573974609375,
+                        "max_wind_knots": 19.67669379262424,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -17.29805013927576,
+                        "lon": 143.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.2216186523438,
+                        "max_wind_knots": 18.212560243523676,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 3.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.7122802734375,
+                        "max_wind_knots": 15.445949078041659,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.7191162109375,
+                        "max_wind_knots": 17.737289711151504,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.8652954101562,
+                        "max_wind_knots": 20.310479600121816,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.9425048828125,
+                        "max_wind_knots": 19.87048419714478,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.6144409179688,
+                        "max_wind_knots": 22.34000868290109,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.7189331054688,
+                        "max_wind_knots": 24.405799176529793,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.3421630859375,
+                        "max_wind_knots": 23.672039393571033,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.16845703125,
+                        "max_wind_knots": 24.604626152629404,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.3436889648438,
+                        "max_wind_knots": 24.736725485177573,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.6519775390625,
+                        "max_wind_knots": 23.619855228295137,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.7818603515625,
+                        "max_wind_knots": 21.997342098104415,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.466796875,
+                        "max_wind_knots": 22.16520848771782,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.1015625,
+                        "max_wind_knots": 19.32957597942555,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.5009155273438,
+                        "max_wind_knots": 22.95755319538397,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 4.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.8693237304688,
+                        "max_wind_knots": 17.759330845325103,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.5220947265625,
+                        "max_wind_knots": 17.383475903078107,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.6380615234375,
+                        "max_wind_knots": 18.774193117102897,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.6411743164062,
+                        "max_wind_knots": 21.099381662367144,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.80078125,
+                        "max_wind_knots": 21.575963225541525,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.2566528320312,
+                        "max_wind_knots": 23.686054540824244,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.2661743164062,
+                        "max_wind_knots": 25.431322011488103,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.189697265625,
+                        "max_wind_knots": 25.34497318019172,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.72265625,
+                        "max_wind_knots": 22.332628898829427,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.7932739257812,
+                        "max_wind_knots": 23.886016169597145,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.432373046875,
+                        "max_wind_knots": 23.08965563262355,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.6629638671875,
+                        "max_wind_knots": 22.592611992471216,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.6063232421875,
+                        "max_wind_knots": 21.54519080188435,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.1659545898438,
+                        "max_wind_knots": 22.093506926854115,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.7510986328125,
+                        "max_wind_knots": 22.3305027898273,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 06:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 143.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.7137451171875,
+                        "max_wind_knots": 25.598429007640817,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 12:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.9263916015625,
+                        "max_wind_knots": 26.744408036719236,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 18:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.8873291015625,
+                        "max_wind_knots": 26.220183187216364,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 5.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.0582885742188,
+                        "max_wind_knots": 17.709538564786172,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.052978515625,
+                        "max_wind_knots": 19.244213197335405,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.742431640625,
+                        "max_wind_knots": 21.658339908118826,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.8428344726562,
+                        "max_wind_knots": 23.52791749499086,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.1016235351562,
+                        "max_wind_knots": 23.930268010177084,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 999.95068359375,
+                        "max_wind_knots": 26.100176282218143,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.4075927734375,
+                        "max_wind_knots": 30.447296047182995,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 998.807373046875,
+                        "max_wind_knots": 29.436967027413242,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.85791015625,
+                        "max_wind_knots": 30.593762588682086,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 999.53271484375,
+                        "max_wind_knots": 30.864529792590915,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.6565551757812,
+                        "max_wind_knots": 27.1168269287488,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.6582641601562,
+                        "max_wind_knots": 24.786469977643026,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.64208984375,
+                        "max_wind_knots": 21.319873151735212,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.238037109375,
+                        "max_wind_knots": 19.591010025951118,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -16.79665738161559,
+                        "lon": 143.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.023193359375,
+                        "max_wind_knots": 20.664473108621856,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 6.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.8778686523438,
+                        "max_wind_knots": 18.011416680491454,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.6830444335938,
+                        "max_wind_knots": 16.237923998729467,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.4241943359375,
+                        "max_wind_knots": 20.49598097293749,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 137.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.822998046875,
+                        "max_wind_knots": 21.90993422804597,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.4628295898438,
+                        "max_wind_knots": 20.97525982481413,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.6656494140625,
+                        "max_wind_knots": 23.245007571480016,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.78125,
+                        "max_wind_knots": 27.29259820146117,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.8560791015625,
+                        "max_wind_knots": 26.492396802714232,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.002685546875,
+                        "max_wind_knots": 24.99131034575057,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.096435546875,
+                        "max_wind_knots": 26.1977305063788,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.6914672851562,
+                        "max_wind_knots": 24.568279626399722,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.916748046875,
+                        "max_wind_knots": 21.834805617913464,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.539306640625,
+                        "max_wind_knots": 20.375667430651298,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 143.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.1657104492188,
+                        "max_wind_knots": 21.991478742693587,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 00:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 144.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.4268798828125,
+                        "max_wind_knots": 21.95018783622747,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 144.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.4801025390625,
+                        "max_wind_knots": 22.778790321871533,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 12:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 144.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.8114624023438,
+                        "max_wind_knots": 20.80658062017958,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-06 18:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 145.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.0237426757812,
+                        "max_wind_knots": 23.151998450500404,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 00:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 146.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.12939453125,
+                        "max_wind_knots": 28.204525596251393,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 06:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 148.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.89453125,
+                        "max_wind_knots": 30.088256750930142,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 12:00:00",
+                    "coordinates": {
+                        "lat": -17.29805013927576,
+                        "lon": 151.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.3865356445312,
+                        "max_wind_knots": 29.21460542288546,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-07 18:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.3421630859375,
+                        "max_wind_knots": 25.7310851976135,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 00:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 153.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.5695190429688,
+                        "max_wind_knots": 26.653623115158123,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 06:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 154.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1000.47802734375,
+                        "max_wind_knots": 27.987193714645255,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 12:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 154.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.509521484375,
+                        "max_wind_knots": 27.626514459737486,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-08 18:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 155.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.270263671875,
+                        "max_wind_knots": 26.84763324754473,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-09 00:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 156.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.356689453125,
+                        "max_wind_knots": 25.486741154997056,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-09 06:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 157.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.26416015625,
+                        "max_wind_knots": 24.91700484291696,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-09 12:00:00",
+                    "coordinates": {
+                        "lat": -17.79944289693593,
+                        "lon": 157.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0156860351562,
+                        "max_wind_knots": 24.01008559751151,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-09 18:00:00",
+                    "coordinates": {
+                        "lat": -18.3008356545961,
+                        "lon": 157.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.8334350585938,
+                        "max_wind_knots": 22.55213474878415,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 7.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -12.4,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0,
+                        "max_wind_knots": 20.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.7701416015625,
+                        "max_wind_knots": 17.124867247512743,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.147216796875,
+                        "max_wind_knots": 19.180150333659164,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 00:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.876953125,
+                        "max_wind_knots": 21.663212239512216,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.293701171875,
+                        "max_wind_knots": 24.565354231552092,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 12:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 138.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1005.3156127929688,
+                        "max_wind_knots": 23.19750266357344,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 18:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 139.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.3197021484375,
+                        "max_wind_knots": 24.72713484992008,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 00:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 139.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.7752075195312,
+                        "max_wind_knots": 27.40630417892352,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 998.5430297851562,
+                        "max_wind_knots": 30.05688634116358,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 12:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 140.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1003.3224487304688,
+                        "max_wind_knots": 27.82407074513182,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-04 18:00:00",
+                    "coordinates": {
+                        "lat": -15.292479108635092,
+                        "lon": 141.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1001.8169555664062,
+                        "max_wind_knots": 24.997050715161592,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 00:00:00",
+                    "coordinates": {
+                        "lat": -15.793871866295262,
+                        "lon": 141.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.656982421875,
+                        "max_wind_knots": 23.09812525122638,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 06:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 142.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1002.5437622070312,
+                        "max_wind_knots": 20.84766898299694,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 12:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1006.0362548828125,
+                        "max_wind_knots": 19.742065861149403,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-05 18:00:00",
+                    "coordinates": {
+                        "lat": -16.295264623955433,
+                        "lon": 142.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.68701171875,
+                        "max_wind_knots": 18.32776852852939,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "SH992027": [
+        {
+            "sample_id": -1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 0.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 12:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.6261596679688,
+                        "max_wind_knots": 20.107096805246847,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.6636962890625,
+                        "max_wind_knots": 18.508016728722936,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1007.266357421875,
+                        "max_wind_knots": 18.78350822022025,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 153.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.3983764648438,
+                        "max_wind_knots": 17.117986705539696,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.61962890625,
+                        "max_wind_knots": 18.504564802716857,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 2.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.2864990234375,
+                        "max_wind_knots": 15.969184028925143,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.3976440429688,
+                        "max_wind_knots": 15.89718418066596,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 3.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.7001342773438,
+                        "max_wind_knots": 16.619704614848988,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 151.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.1832275390625,
+                        "max_wind_knots": 16.78158959483851,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 4.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.085693359375,
+                        "max_wind_knots": 18.73280723488184,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.791086350974922,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.646728515625,
+                        "max_wind_knots": 14.859729135066859,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 5.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 152.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.2455444335938,
+                        "max_wind_knots": 14.759034052506667,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -13.788300835654596,
+                        "lon": 151.0
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.651611328125,
+                        "max_wind_knots": 14.43765231602167,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 6.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -13.286908077994426,
+                        "lon": 152.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.5903930664062,
+                        "max_wind_knots": 15.905925031105776,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 151.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.07177734375,
+                        "max_wind_knots": 16.535615798670946,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 7.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -11.5,
+                        "lon": 152.7
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1004.0,
+                        "max_wind_knots": 25.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-02 18:00:00",
+                    "coordinates": {
+                        "lat": -12.785515320334255,
+                        "lon": 151.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1009.1038818359375,
+                        "max_wind_knots": 16.59491756826931,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                },
+                {
+                    "valid_time": "2027-01-03 06:00:00",
+                    "coordinates": {
+                        "lat": -14.289693593314752,
+                        "lon": 150.5
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1008.4556274414062,
+                        "max_wind_knots": 16.152028856555,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        }
+    ],
+    "SH982027": [
+        {
+            "sample_id": -1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 0.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 1.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 2.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 3.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 4.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 5.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 6.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sample_id": 7.0,
+            "data_points": [
+                {
+                    "valid_time": "2027-01-02 06:00:00",
+                    "coordinates": {
+                        "lat": -14.4,
+                        "lon": 99.1
+                    },
+                    "intensity": {
+                        "mslp_hpa": 1010.0,
+                        "max_wind_knots": 15.0,
+                        "r34_quadrant_km": {
+                            "NE": 0.0,
+                            "SE": 0.0,
+                            "SW": 0.0,
+                            "NW": 0.0
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
